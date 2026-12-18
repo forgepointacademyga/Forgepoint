@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="ForgePoint helps young people build practical skills, confidence, character, and leadership through hands-on learning.">
+<title>ForgePoint | Building Skills. Forging Character.</title>
+<style>
+:root{--ink:#17212b;--ink2:#202d38;--steel:#aeb8bf;--paper:#f3f1eb;--white:#fff;--orange:#d66b32;--orange2:#ef8a4c;--muted:#5b6871;--line:#d8d7d1;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.6}a{color:inherit}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}.topbar{background:#111a22;color:#dce2e6;font-size:.82rem;padding:9px 0;letter-spacing:.08em;text-transform:uppercase}.topbar .wrap{display:flex;justify-content:space-between;gap:16px}.nav{background:var(--ink);color:white;position:sticky;top:0;z-index:10;border-bottom:3px solid var(--orange)}.navinner{display:flex;align-items:center;justify-content:space-between;min-height:78px;gap:24px}.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;letter-spacing:.12em;font-size:1.3rem}.mark{width:42px;height:42px;border:2px solid var(--orange);display:grid;place-items:center;color:var(--orange);font-weight:900;transform:skew(-7deg)}.brand span small{display:block;font-size:.55rem;letter-spacing:.2em;color:#aeb8bf;font-weight:600}.links{display:flex;gap:25px;align-items:center}.links a{text-decoration:none;color:#e3e8eb;font-size:.9rem;font-weight:700}.links a:hover{color:var(--orange2)}.btn{display:inline-block;background:var(--orange);color:white!important;text-decoration:none;padding:13px 21px;font-weight:800;letter-spacing:.04em;border:0;cursor:pointer;transition:.2s}.btn:hover{background:#b95422;transform:translateY(-2px)}.btn.outline{background:transparent;border:1px solid #c5cdd2}.btn.outline:hover{background:#fff;color:var(--ink)!important}.hero{background:linear-gradient(90deg,rgba(15,23,31,.97) 0%,rgba(15,23,31,.88) 48%,rgba(15,23,31,.45) 100%),url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=2000&q=85') center/cover;color:white;padding:105px 0 100px;position:relative}.eyebrow{color:var(--orange2);font-weight:900;letter-spacing:.2em;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.7rem,6vw,5.3rem);line-height:1.02;max-width:780px;margin:16px 0 22px;letter-spacing:-.04em}.hero h1 em{font-style:normal;color:var(--orange2)}.hero p{font-size:1.15rem;max-width:620px;color:#d6dde1;margin:0 0 30px}.heroactions{display:flex;gap:13px;flex-wrap:wrap}.hero-note{margin-top:55px;border-left:3px solid var(--orange);padding-left:16px;color:#c4cdd2;font-size:.9rem;max-width:600px}.section{padding:82px 0}.section.dark{background:var(--ink);color:white}.section h2{font-size:clamp(2rem,4vw,3.15rem);line-height:1.08;letter-spacing:-.035em;margin:10px 0 18px}.lead{font-size:1.12rem;color:var(--muted);max-width:760px}.dark .lead{color:#c5cdd2}.introgrid{display:grid;grid-template-columns:1.15fr .85fr;gap:55px;align-items:center}.quote-panel{background:#e5e1d7;padding:35px;border-left:5px solid var(--orange);font-size:1.35rem;font-weight:800;line-height:1.35}.quote-panel small{display:block;font-size:.78rem;color:var(--muted);font-weight:700;letter-spacing:.12em;text-transform:uppercase;margin-top:18px}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}.card{background:#263541;padding:28px;border-top:4px solid var(--orange);min-height:230px}.num{font-size:.78rem;color:var(--orange2);font-weight:900;letter-spacing:.16em}.card h3{font-size:1.35rem;margin:13px 0 9px}.card p{color:#c6d0d5;margin:0}.icon{font-size:1.6rem;color:var(--orange2)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:35px;border:1px solid #43515b}.step{padding:24px;border-right:1px solid #43515b}.step:last-child{border:0}.step b{display:block;color:var(--orange2);font-size:1.8rem}.step h3{margin:9px 0}.step p{color:#c5cdd2;font-size:.94rem;margin:0}.audience{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:35px}.audience article{background:white;padding:30px;border:1px solid var(--line)}.audience h3{font-size:1.35rem;margin:0 0 10px}.audience p{color:var(--muted);margin:0}.cta{background:var(--orange);color:white;padding:60px 0}.cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:30px}.cta h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 8px}.cta p{margin:0;color:#fff0e8}.cta .btn{background:var(--ink)}.contactgrid{display:grid;grid-template-columns:1fr 1fr;gap:45px}.contactbox{background:#fff;padding:28px;border:1px solid var(--line)}.contactbox p{color:var(--muted)}.contactbox strong{color:var(--ink)}.footer{background:#101820;color:#aeb8bf;padding:30px 0;font-size:.85rem}.footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{color:white;letter-spacing:.12em}.mobilehint{display:none}
+@media(max-width:800px){.links{gap:12px}.links a:not(.btn){display:none}.introgrid,.contactgrid{grid-template-columns:1fr}.cards{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.step:nth-child(2){border-right:0}.step:nth-child(-n+2){border-bottom:1px solid #43515b}.cta .wrap{align-items:flex-start;flex-direction:column}.hero{padding:78px 0}.topbar .wrap{justify-content:center}.topbar span:last-child{display:none}}
+@media(max-width:480px){.wrap{width:min(100% - 28px,var(--max))}.navinner{min-height:68px}.brand{font-size:1.05rem}.mark{width:36px;height:36px}.links .btn{padding:10px 12px;font-size:.8rem}.steps{grid-template-columns:1fr}.step{border-right:0!important;border-bottom:1px solid #43515b}.step:last-child{border-bottom:0}.audience{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="wrap"><span>Hands-on learning • Character • Leadership</span><span>Serving families in our community</span></div></div>
+<header class="nav"><div class="wrap navinner">
+<a class="brand" href="#home"><span class="mark">F</span><span>FORGEPOINT<small>SKILLS • CHARACTER • FUTURE</small></span></a>
+<nav class="links"><a href="#mission">Our Mission</a><a href="#programs">Programs</a><a href="#families">For Families</a><a class="btn" href="#contact">Get in Touch</a></nav>
+</div></header>
+<main>
+<section class="hero" id="home"><div class="wrap">
+<div class="eyebrow">Practical skills. Purposeful growth.</div>
+<h1>Building Skills.<br><em>Forging Character.</em></h1>
+<p>ForgePoint helps young people discover what they can do, how they can lead, and what they can become through hands-on learning and meaningful experiences.</p>
+<div class="heroactions"><a class="btn" href="#programs">Explore What We Do</a><a class="btn outline" href="#contact">Connect With ForgePoint</a></div>
+<div class="hero-note">A place to learn by doing, grow through challenge, and build skills that last well beyond the workshop.</div>
+</div></section>
+
+<section class="section" id="mission"><div class="wrap introgrid">
+<div><div class="eyebrow">Why ForgePoint</div><h2>More than making things.<br>Building capable people.</h2>
+<p class="lead">Young people need opportunities to work with their hands, solve real problems, communicate clearly, and learn what it means to be part of a team. ForgePoint brings those experiences together in a positive, supportive environment.</p>
+<p>Our goal is to help students build confidence through practical projects while developing the habits and character that support success at school, at work, and in life.</p></div>
+<div class="quote-panel">“Give a young person the opportunity to build something with their hands—and the confidence to build something with their future.”<small>The ForgePoint mindset</small></div>
+</div></section>
+
+<section class="section dark" id="programs"><div class="wrap">
+<div class="eyebrow">What students develop</div><h2>Skills for the workbench.<br>Strength for the real world.</h2>
+<p class="lead">ForgePoint combines hands-on projects with life skills and leadership development. Activities are designed to be age-appropriate, supervised, and focused on growth.</p>
+<div class="cards">
+<article class="card"><div class="icon">▧</div><div class="num">01 / HANDS-ON</div><h3>Woodworking & Making</h3><p>Learn to plan, measure, create, use tools responsibly, and take pride in completing a project.</p></article>
+<article class="card"><div class="icon">◇</div><div class="num">02 / CHARACTER</div><h3>Servant Leadership</h3><p>Practice responsibility, integrity, respect, helping others, and leading by example.</p></article>
+<article class="card"><div class="icon">⌘</div><div class="num">03 / TEAMWORK</div><h3>Communication & Collaboration</h3><p>Listen, share ideas, work through challenges, and contribute to a team goal.</p></article>
+<article class="card"><div class="icon">＋</div><div class="num">04 / THINKING</div><h3>Critical Thinking</h3><p>Break problems into steps, evaluate options, learn from mistakes, and adapt.</p></article>
+<article class="card"><div class="icon">◎</div><div class="num">05 / CONFIDENCE</div><h3>Practical Life Skills</h3><p>Build self-reliance, patience, focus, and the confidence that comes from learning by doing.</p></article>
+<article class="card"><div class="icon">✦</div><div class="num">06 / PURPOSE</div><h3>Community & Service</h3><p>Discover the value of contributing, serving others, and putting new skills to good use.</p></article>
+</div>
+</div></section>
+
+<section class="section"><div class="wrap">
+<div class="eyebrow">The ForgePoint approach</div><h2>Learn it. Build it. Live it.</h2>
+<p class="lead">The process matters as much as the finished project. Students are encouraged to try, ask questions, work together, and keep improving.</p>
+<div class="steps">
+<div class="step"><b>01</b><h3>Discover</h3><p>Explore a new skill, tool, idea, or challenge.</p></div>
+<div class="step"><b>02</b><h3>Practice</h3><p>Learn safe habits and build skills through guided activity.</p></div>
+<div class="step"><b>03</b><h3>Create</h3><p>Work through a project and solve problems along the way.</p></div>
+<div class="step"><b>04</b><h3>Grow</h3><p>Reflect on the experience and carry the lesson forward.</p></div>
+</div>
+</div></section>
+
+<section class="section" id="families" style="background:#e8e5dc"><div class="wrap">
+<div class="eyebrow">For parents & caregivers</div><h2>A place to grow confidence and capability.</h2>
+<p class="lead">ForgePoint is being developed for young people, with an emphasis on positive mentorship, practical learning, and personal growth.</p>
+<div class="audience">
+<article><h3>What families can expect</h3><p>A welcoming learning environment where students are encouraged to participate, respect others, try new things, and take pride in their progress.</p></article>
+<article><h3>What we're building toward</h3><p>Hands-on learning opportunities for children and teens, with projects and activities adapted to students’ ages, experience, and abilities.</p></article>
+</div>
+<p style="margin-top:22px;color:#5b6871;font-size:.9rem">Program schedules, age groupings, enrollment details, and safety procedures will be shared as offerings are finalized.</p>
+</div></section>
+
+<section class="cta"><div class="wrap"><div><h2>Help a young person find their point of possibility.</h2><p>Reach out to learn more about ForgePoint and future program opportunities.</p></div><a class="btn" href="#contact">Contact ForgePoint</a></div></section>
+
+<section class="section" id="contact"><div class="wrap contactgrid">
+<div><div class="eyebrow">Start a conversation</div><h2>Let's build something meaningful.</h2><p class="lead">Interested in future programs, volunteering, or learning more about ForgePoint? We would love to hear from you.</p></div>
+<div class="contactbox"><h3>Connect with ForgePoint</h3><p>Contact information and enrollment details will be added here as the organization prepares to welcome families.</p><p><strong>Location:</strong> Lamar County / Middle Georgia area</p><p><strong>Programs:</strong> Youth hands-on learning and leadership development</p><p><strong>Email:</strong> Add your business email address</p><p><strong>Phone:</strong> Add your preferred business phone number</p></div>
+</div></section>
+</main>
+<footer class="footer"><div class="wrap"><div><strong>FORGEPOINT</strong><br>Building Skills. Forging Character. Shaping Leaders.</div><div>© <span id="year"></span> ForgePoint. All rights reserved.</div></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
